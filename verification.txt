@@ -1,0 +1,7 @@
+Closed-form case: duration=0.527300365717; each hold=0.263650182858
+Direct work=3.062500000000; optimal=1.088447717146; reduction=64.45885005%
+Second hold becomes a two-hold protocol above duration=0.128981844215
+Exhaustive rational check: 65536 sequences; violations=0; strict improvements=65371
+Best grid sequence=(1, 1, 1, 1, 2, 2, 2, 2); grid work=1.151430694070; exact fraction=367382123661996609282371/319065772307490039453444
+Same deadline with free switch times: holds=[0.22701403916967045, 0.24411810345586338]; work=1.151033734988; tangent_gap=5.04e-17
+Seeded variable-duration/multiaxis checks=1200; violations=0; largest formula discrepancy=1.421e-14
